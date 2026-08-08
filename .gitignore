@@ -1,0 +1,82 @@
+# ==============================
+# Qt / CMake Build Directories
+# ==============================
+
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+install_manifest.txt
+
+# Qt generated files
+*_autogen/
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# ==============================
+# Qt Creator
+# ==============================
+
+*.pro.user
+*.pro.user.*
+*.qtc_clangd
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+
+# ==============================
+# Visual Studio / MinGW
+# ==============================
+
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sdf
+*.VC.db
+*.VC.opendb
+
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# ==============================
+# Debug / Release
+# ==============================
+
+Debug/
+Release/
+debug/
+release/
+
+# ==============================
+# Ninja
+# ==============================
+
+.ninja_deps
+.ninja_log
+
+# ==============================
+# OS Files
+# ==============================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Temporary / Backup Files
+# ==============================
+
+*.tmp
+*.temp
+*.bak
+*~

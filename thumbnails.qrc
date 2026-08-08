@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/Pic/buttons">
+        <file>thumbnails/pexels-eberhardgross-1367192 (1).jpg</file>
+        <file>thumbnails/pexels-george-desipris-1709038 (1).jpg</file>
+        <file>thumbnails/pexels-iriser-1366957 (1).jpg</file>
+        <file>thumbnails/pexels-maoriginalphotography-1485894 (1).jpg</file>
+        <file>thumbnails/pexels-pok-rie-33563-2049422 (1).jpg</file>
+        <file>thumbnails/pexels-tomfisk-2213443 (1).jpg</file>
+        <file>thumbnails/pexels-umkreisel-app-1146134 (1).jpg</file>
+        <file>thumbnails/pexels-lilartsy-1213447-transformed.jpeg</file>
+        <file>thumbnails/pexels-sohi-807598-transformed (1).jpeg</file>
+        <file>thumbnails/pexels-eberhardgross-443446-transformed.jpeg</file>
+    </qresource>
+</RCC>

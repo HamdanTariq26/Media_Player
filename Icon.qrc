@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/app/icon">
+        <file>icon/MediaPlayer.ico</file>
+        <file>icon/329_kxU_icon.ico</file>
+    </qresource>
+</RCC>

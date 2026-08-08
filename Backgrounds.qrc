@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/img/background">
+        <file>backgrounds/pexels-sohi-807598.jpg</file>
+        <file>backgrounds/pexels-asadphoto-1456291.jpg</file>
+        <file>backgrounds/pexels-baskincreativeco-1480807.jpg</file>
+        <file>backgrounds/pexels-eberhardgross-443446.jpg</file>
+        <file>backgrounds/pexels-eberhardgross-1367192.jpg</file>
+        <file>backgrounds/pexels-esan-2085998.jpg</file>
+        <file>backgrounds/pexels-francesco-ungaro-1525041.jpg</file>
+        <file>backgrounds/pexels-george-desipris-1709038.jpg</file>
+        <file>backgrounds/pexels-iriser-1366957.jpg</file>
+        <file>backgrounds/pexels-lilartsy-1213447.jpg</file>
+        <file>backgrounds/pexels-maoriginalphotography-1485894.jpg</file>
+        <file>backgrounds/pexels-pok-rie-33563-2049422.jpg</file>
+        <file>backgrounds/pexels-tomfisk-2213443.jpg</file>
+        <file>backgrounds/pexels-umkreisel-app-1146134.jpg</file>
+    </qresource>
+</RCC>
