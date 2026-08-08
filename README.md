@@ -331,11 +331,17 @@ The project is configured as a Qt executable named `MediaPlayer`.
 
 ## 🖼️ Screenshots
 
+### Main Interface
 
-```markdown
 ![Media Player](screenshots/main-window.png)
-![Media Player](screenshots/backgrounds.png)
-```
+
+### Playlist
+
+![Playlist](screenshots/playlist.png)
+
+### Background Selection
+
+![Background Selection](screenshots/backgrounds.png)
 
 ---
 
