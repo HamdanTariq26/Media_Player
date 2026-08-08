@@ -337,7 +337,7 @@ The project is configured as a Qt executable named `MediaPlayer`.
 
 ### Playlist
 
-![Playlist](screenshots/playlist.png)
+![Playlist](screenshots/Playlist.png)
 
 ### Background Selection
 
